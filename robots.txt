@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smartexceltip.github.io/calculators/sitemap.xml
